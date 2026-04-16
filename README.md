@@ -109,9 +109,8 @@ Future improvements may include better scoring models and expanded integrations.
 
 ---
 
-Screenshots of news articles will be added later.
-
-The system with the AI currently runs on a home server which is offline while I am away.
+### News Article
+![News Article](images/News_Article.JPEG)
 
 ### Volleybal Scores Notification
 ![Volleybal Scores](images/Volleybal_Scores.JPEG)
